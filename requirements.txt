@@ -1,0 +1,8 @@
+flask
+flask-cors
+pandas
+numpy
+xgboost
+shap
+scikit-learn
+gunicorn
